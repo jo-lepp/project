@@ -1,0 +1,21 @@
+#Workflow
+
+# Space for importing 
+
+# Module of functions
+    # cleaning: extracting euks, extracting bacteria, extracting based on completeness/contam criteria
+    # analysis: contig N50 range, number of bins
+
+# Streamlit app
+    # choose input file from list
+    # choose filering criteria, input complete/contam thresholds
+    # Output: separate dataframes for euks and bacteria, summary stats, plots of N50 and number of bins
+    # other visualizations - allow user to choose x/y axis values?
+    # scatterplot of complete/contam, color by euk/bacteria
+
+notes on process:
+- making sure column names were right, correct tools to correct taxonomy
+
+notes on concepts:
+
+- copying df before changing it (don't remember what it's called)
