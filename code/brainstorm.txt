@@ -14,7 +14,8 @@
     # scatterplot of complete/contam, color by euk/bacteria
 
 notes on process:
-- making sure column names were right, correct tools to correct taxonomy
+- making sure column names were right, correct tools to correct taxonomy (AI terrible at this)
+- hardest part of "cleaning" was getting the tests to find the file
 
 notes on concepts:
 
