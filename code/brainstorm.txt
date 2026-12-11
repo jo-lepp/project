@@ -4,9 +4,9 @@
 
 # Module of functions
     # cleaning: extracting euks, extracting bacteria, extracting based on completeness/contam criteria
-    # analysis: contig N50 range, number of bins (NOT DONE)
+    # analysis: contig N50 range, number of bins, summary stats, full analysis
     # visualizations: scatterplot of bins complete/contam, color by euk/bacteria (NOT DONE)
-    # Note: control for no rows (NOT DONE)
+    # Note: control for no rows (DONE)
 
 # Streamlit app
     # choose input file from list
@@ -17,8 +17,9 @@
 notes on process:
 - making sure column names were right, correct tools to correct taxonomy (AI terrible at this)
 - hardest part of "cleaning" was getting the tests to find the file
+- AI helpful for generating data for tests
 
 notes on concepts:
 
 - copying df before changing it (don't remember what it's called)
-- modules, __init__.py
+- modules, __init__.py, docstrings
