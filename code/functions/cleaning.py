@@ -33,7 +33,7 @@ def extract_bacteria(df):
     all_df = df.copy()
     bacteria_df = pd.DataFrame()
     for index, row in all_df.iterrows():
-        if 'd_Bacteria' in row['GTDB_classification']:
+        if 'Bacteria' in row['GTDB_classification']:
             bacteria_df = pd.concat([bacteria_df, row.to_frame().T], ignore_index=True)
     return bacteria_df
 

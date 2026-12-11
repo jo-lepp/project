@@ -4,14 +4,15 @@
 
 # Module of functions
     # cleaning: extracting euks, extracting bacteria, extracting based on completeness/contam criteria
-    # analysis: contig N50 range, number of bins
+    # analysis: contig N50 range, number of bins (NOT DONE)
+    # visualizations: scatterplot of bins complete/contam, color by euk/bacteria (NOT DONE)
+    # Note: control for no rows (NOT DONE)
 
 # Streamlit app
     # choose input file from list
-    # choose filering criteria, input complete/contam thresholds
+    # choose filtering criteria, input complete/contam thresholds
     # Output: separate dataframes for euks and bacteria, summary stats, plots of N50 and number of bins
     # other visualizations - allow user to choose x/y axis values?
-    # scatterplot of complete/contam, color by euk/bacteria
 
 notes on process:
 - making sure column names were right, correct tools to correct taxonomy (AI terrible at this)
@@ -20,3 +21,4 @@ notes on process:
 notes on concepts:
 
 - copying df before changing it (don't remember what it's called)
+- modules, __init__.py
