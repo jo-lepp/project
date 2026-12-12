@@ -18,7 +18,7 @@ notes on process:
 - making sure column names were right, correct tools to correct taxonomy (AI terrible at this)
 - hardest part of "cleaning" was getting the tests to find the file
 - AI helpful for generating data for tests, not great at predicting values
-- 
+- as im building streamlit, realizing i need more cleaning functions
 
 notes on concepts:
 
