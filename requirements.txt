@@ -4,3 +4,7 @@
 openpyxl
 pytest
 pandas
+seaborn
+matplotlib
+streamlit
+

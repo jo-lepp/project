@@ -1,23 +1,17 @@
-"""An example module — replace it with your own project code.
+import streamlit as st
+import pandas as pd
+import functions
 
-It shows the pattern used in the assignments: small functions that are easy
-to test, plus a main block so you can also run the file as a program:
+# Streamlit app
+    # choose input file from list
+    # choose filtering criteria, input complete/contam thresholds
+    # Output: separate dataframes for euks and bacteria, summary stats, plots of N50 and number of bins
+    # other visualizations - allow user to choose x/y axis values?
 
-    python code/project.py
-"""
+# Choose input file
 
+data_file = st.file_uploader("Upload your genome data file (.xlsx format)", type=["xlsx"])
 
-def word_count(text: str) -> int:
-    """Return the number of words in text."""
-    return len(text.split())
+# choose filtering criteria, input complete/contam thresholds
 
-
-def shout(text: str) -> str:
-    """Return text in upper case with an exclamation point."""
-    return text.strip().upper() + "!"
-
-
-if __name__ == "__main__":
-    message = "hello from my ist356 project"
-    print(shout(message))
-    print(f"That message has {word_count(message)} words.")
+st.multiselect()

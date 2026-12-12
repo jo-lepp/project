@@ -17,10 +17,12 @@
 notes on process:
 - making sure column names were right, correct tools to correct taxonomy (AI terrible at this)
 - hardest part of "cleaning" was getting the tests to find the file
-- AI helpful for generating data for tests
+- AI helpful for generating data for tests, not great at predicting values
+- 
 
 notes on concepts:
 
 - copying df before changing it (don't remember what it's called)
 - modules, __init__.py, docstrings
 - it was helpful learning how to test
+- streamlit design
