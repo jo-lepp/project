@@ -30,7 +30,7 @@ filtering_criteria = st.multiselect(
     ["Quality Control", "Avg Gene Length", "Number of Contigs"],
 )
 
-eukaryote_complete_threshold = 90
+eukaryote_complete_threshold = 60
 eukaryote_contam_threshold = 5
 bacteria_complete_threshold = 90
 bacteria_contam_threshold = 5
@@ -40,7 +40,7 @@ num_contigs_threshold = 100
 if "Quality Control" in filtering_criteria:
     st.write("Set completeness and contamination thresholds for eukaryotes and bacteria:")
     eukaryote_complete_threshold = st.slider(
-        "Set minimum completeness threshold for eukaryotes", 0, 100, 90
+        "Set minimum completeness threshold for eukaryotes", 0, 100, 60
     )
     eukaryote_contam_threshold = st.slider(
         "Set maximum contamination threshold for eukaryotes", 0, 100, 5
@@ -54,7 +54,7 @@ if "Quality Control" in filtering_criteria:
 
 if "Avg Gene Length" in filtering_criteria:
     gene_length_threshold = st.slider(
-        "Set minimum average gene length threshold", 0, 10000, 500
+        "Set minimum average gene length threshold", 0, 2000, 500
     )
 
 if "Number of Contigs" in filtering_criteria:

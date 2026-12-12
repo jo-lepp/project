@@ -26,3 +26,23 @@ notes on concepts:
 - modules, __init__.py, docstrings
 - it was helpful learning how to test
 - streamlit design
+
+Notes for Reflection:
+Approach. How did you go about building this? Why these data sources and techniques? What did you try that did not work?
+- i noticed that the analysis was a pain, met with lab members to see what they needed, thought about making it a 
+    part of the larger pipeline
+
+Code walkthrough. Show your code on screen and walk through at least three meaningful parts. For each, explain what 
+it does, why you did it that way, and which course concept it reflects (for example: merge vs. concat, melt/pivot, apply with lambdas, API requests with error handling or caching, Playwright locators, Streamlit state/caching, FastAPI endpoints, Plotly/Folium visualizations).
+1. splitting functions into module files, docstrings
+2. merge vs concat
+3. Streamlit design, Plotly visualizations
+
+Changes along the way:
+more error handling, changing defaults of sliders
+
+AI use. What did you use AI for? Describe at least one time the AI’s output was wrong, incomplete, or needed changing, and how you found and fixed it.
+- for testing data (it gave wrong values)
+- it couldn't see the column names
+Gap analysis. What are the weaknesses of your final product (data quality, edge cases, error handling, testing, scalability, usability)? What would you improve next, and in what order? I may ask to meet briefly with you to walk through your code if anything in your submission needs clarification.
+- weaknesses in error handing regarding uploaded files: wanted to keep it as an option in case we point people towards this, but it could get complicated
