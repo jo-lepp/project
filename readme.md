@@ -17,7 +17,7 @@ Alternatively, from the VS Code **Run and Debug** panel, open a file and choose:
 
 ## Data Sources
 
-Default input files (incendi/vanella) are files from the AMOeBA-ME pipeline (found in another one of my repositories), from samples collected and cultured by the Oliverio Lab at Syracuse University.
+Default input files (incendi/vanella) are files from the AMEoBA-ME pipeline (found in another one of my repositories), from samples collected and cultured by the Oliverio Lab at Syracuse University.
 
 ## AI Use Statement
 
