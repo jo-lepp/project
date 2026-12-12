@@ -91,7 +91,7 @@ def filter_by_gene_length(df, min_length):
     all_df = df.copy()
     filtered_df = pd.DataFrame()
     for index, row in all_df.iterrows():
-        if row['Avg_Gene_Length'] >= min_length:
+        if row['Average_Gene_Length'] >= min_length:
             filtered_df = pd.concat([filtered_df, row.to_frame().T], ignore_index=True)
     return filtered_df
 

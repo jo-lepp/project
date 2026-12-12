@@ -38,6 +38,14 @@ def summary_table(df):
     Returns:
     pd.DataFrame: Summary table with statistics.
     """
+    if df.empty:
+        return pd.DataFrame({
+            'Total Bins': [0],
+            'N50 Range': [(None, None)],
+            'Avg_Gene_Length': [None],
+            'Avg_Genome_Size': [None],
+            'Max_Contig_Length': [None]
+        })
     summary = {
         'Total Bins': [number_of_bins(df)],
         'N50 Range': [n50_range(df)],
