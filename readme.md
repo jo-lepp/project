@@ -1,6 +1,6 @@
 # IST356 Project
 
-This project is for IST356: Programming Techs for Data Analytics. It takes an output file of genomic bin data from the AMOeBA-ME pipeline and cleans/filters it based on user input, in order to return summary statistics of meaningful benchmarks and visualizations of bins for quality control monitoring. It splits eukaryotic bins based off of GVClass taxonomy, and bacterial bins based off of GTDB-Tk taxonomy.
+This project is for IST356: Programming Techs for Data Analytics. It takes an output file of genomic bin data from the AMEoBA-ME pipeline and cleans/filters it based on user input, in order to return summary statistics of meaningful benchmarks and visualizations of bins for quality control monitoring. It splits eukaryotic bins based off of GVClass taxonomy, and bacterial bins based off of GTDB-Tk taxonomy.
 
 ## Getting Started
 1. Fork this repository to your own GitHub account.
