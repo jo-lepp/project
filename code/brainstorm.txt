@@ -23,3 +23,4 @@ notes on concepts:
 
 - copying df before changing it (don't remember what it's called)
 - modules, __init__.py, docstrings
+- it was helpful learning how to test

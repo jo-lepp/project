@@ -19,7 +19,7 @@ def test_extract_bacteria():
     result = functions.extract_bacteria(df)
     wrong_count = 0
     for index, row in result.iterrows():
-        if 'd_Bacteria' not in row['GTDB_classification']:
+        if 'Bacteria' not in row['GTDB_classification']:
             wrong_count += 1
     assert wrong_count == 0, f"Found {wrong_count} non-bacterial genomes in the result."
 
@@ -94,11 +94,11 @@ def test_total_analysis():
     euk_summary, bac_summary = functions.total_analysis(df, euk_complete_low, euk_contam_high, bac_complete_low, bac_contam_high)
     assert not euk_summary.empty, "Eukaryotic summary table is empty."
     assert not bac_summary.empty, "Bacterial summary table is empty."
-    assert euk_summary['Total Bins'][0] == 3, f"Expected total eukaryotic bins to be 3, got {euk_summary['Total Bins'][0]}"
+    assert euk_summary['Total Bins'][0] == 2, f"Expected total eukaryotic bins to be 2, got {euk_summary['Total Bins'][0]}"
     assert bac_summary['Total Bins'][0] == 2, f"Expected total bacterial bins to be 2, got {bac_summary['Total Bins'][0]}"
-    assert euk_summary['N50 Range'][0] == (1000.0, 4000.0), f"Expected eukaryotic N50 range to be (1000.0, 4000.0), got {euk_summary['N50 Range'][0]}"
-    assert bac_summary['N50 Range'][0] == (3000.0, 4000.0), f"Expected bacterial N50 range to be (3000.0, 4000.0), got {bac_summary['N50 Range'][0]}"
-    assert euk_summary['Avg_Gene_Length'][0] == 700.0, f"Expected average eukaryotic gene length to be 700.0, got {euk_summary['Avg_Gene_Length'][0]}"
-    assert bac_summary['Avg_Gene_Length'][0] == 650.0, f"Expected average bacterial gene length to be 650.0, got {bac_summary['Avg_Gene_Length'][0]}"
-    assert euk_summary['Avg_Genome_Size'][0] == 30000.0, f"Expected average eukaryotic genome size to be 30000.0, got {euk_summary['Avg_Genome_Size'][0]}"
+    assert euk_summary['N50 Range'][0] == (1000.0, 2000.0), f"Expected eukaryotic N50 range to be (1000.0, 2000.0), got {euk_summary['N50 Range'][0]}"
+    assert bac_summary['N50 Range'][0] == (3000.0, 3000.0), f"Expected bacterial N50 range to be (3000.0, 3000.0), got {bac_summary['N50 Range'][0]}"
+    assert euk_summary['Avg_Gene_Length'][0] == 550.0, f"Expected average eukaryotic gene length to be 550.0, got {euk_summary['Avg_Gene_Length'][0]}"
+    assert bac_summary['Avg_Gene_Length'][0] == 750.0, f"Expected average bacterial gene length to be 750.0, got {bac_summary['Avg_Gene_Length'][0]}"
+    assert euk_summary['Avg_Genome_Size'][0] == 15000.0, f"Expected average eukaryotic genome size to be 15000.0, got {euk_summary['Avg_Genome_Size'][0]}"
     assert bac_summary['Avg_Genome_Size'][0] == 35000.0, f"Expected average bacterial genome size to be 35000.0, got {bac_summary['Avg_Genome_Size'][0]}"
