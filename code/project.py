@@ -110,19 +110,24 @@ if run_analysis:
 
     st.success("Analysis complete")
 
+    euk_summary = functions.summary_table(filtered_euks).assign(Genome_Type="Eukaryotic")
+    bacteria_summary = functions.summary_table(filtered_bacteria).assign(
+        Genome_Type="Bacterial"
+    )
+
     euk_column, bacteria_column = st.columns(2)
 
     with euk_column:
         st.subheader("Filtered Eukaryotic Genomes")
         st.dataframe(filtered_euks, use_container_width=True)
         st.subheader("Eukaryotic Summary")
-        st.dataframe(functions.summary_table(filtered_euks), use_container_width=True)
+        st.dataframe(euk_summary.drop(columns="Genome_Type"), use_container_width=True)
 
     with bacteria_column:
         st.subheader("Filtered Bacterial Genomes")
         st.dataframe(filtered_bacteria, use_container_width=True)
         st.subheader("Bacterial Summary")
-        st.dataframe(functions.summary_table(filtered_bacteria), use_container_width=True)
+        st.dataframe(bacteria_summary.drop(columns="Genome_Type"), use_container_width=True)
 
     st.subheader("Visualizations")
     figure_column, bacterial_column = st.columns(2)
@@ -130,3 +135,14 @@ if run_analysis:
         st.pyplot(functions.plot_euks(filtered_euks, "Eukaryotic Completeness vs. Contamination"))
     with bacterial_column:
         st.pyplot(functions.plot_bacteria(filtered_bacteria, "Bacterial Completeness vs. Contamination"))
+
+    summary_data = pd.concat([euk_summary, bacteria_summary], ignore_index=True)
+    summary_csv = summary_data.to_csv(index=False).encode("utf-8-sig")
+    st.subheader("Download Summary Statistics")
+    st.download_button(
+        label="Download summary CSV",
+        data=summary_csv,
+        file_name="summary_data.csv",
+        mime="text/csv",
+        on_click="ignore",
+    )
