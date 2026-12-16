@@ -3,7 +3,7 @@ import pandas as pd
 import functions
 
 st.title("Genome Pipeline Downstream Analysis")
-st.subheader("A tool made for downstream analysis of genome data recovered from the AMoEBA-ME pipeline.")
+st.subheader("A tool made for downstream analysis of genome data recovered from the AMEoBA-ME pipeline.")
 
 file_choice = st.selectbox(
     "Choose your output file from the pipeline",

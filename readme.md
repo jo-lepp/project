@@ -1,6 +1,6 @@
 # IST356 Project
 
-This project is for IST356: Programming Techs for Data Analytics. It takes an output file of genomic bin data from the AMOeBA-ME pipeline and cleans/filters it based on user input, in order to return summary statistics of meaningful benchmarks and visualizations of bins for quality control monitoring. It splits eukaryotic bins based off of GVClass taxonomy, and bacterial bins based off of GTDB-Tk taxonomy.
+This project is for IST356: Programming Techs for Data Analytics. It takes an output file of genomic bin data from the AMEoBA-ME pipeline and cleans/filters it based on user input, in order to return summary statistics of meaningful benchmarks and visualizations of bins for quality control monitoring. It splits eukaryotic bins based off of GVClass taxonomy, and bacterial bins based off of GTDB-Tk taxonomy.
 
 ## Getting Started
 1. Fork this repository to your own GitHub account.
@@ -17,7 +17,7 @@ Alternatively, from the VS Code **Run and Debug** panel, open a file and choose:
 
 ## Data Sources
 
-Default input files (incendi/vanella) are files from the AMOeBA-ME pipeline (found in another one of my repositories), from samples collected and cultured by the Oliverio Lab at Syracuse University.
+Default input files (incendi/vanella) are files from the AMEoBA-ME pipeline (found in another one of my repositories), from samples collected and cultured by the Oliverio Lab at Syracuse University.
 
 ## AI Use Statement
 
